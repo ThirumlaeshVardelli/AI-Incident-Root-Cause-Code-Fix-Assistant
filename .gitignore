@@ -1,0 +1,26 @@
+.venv/
+node_modules/
+.next/
+.env*
+!.env.example
+*.db*
+__pycache__/
+.*cache/
+*.log
+*.tsbuildinfo
+frontend/public/monaco/
+*.local
+/.models/
+
+# Local review and release artifacts. Publish only after explicit review.
+/evaluation/assessment_provenance_final*.json
+/evaluation/comparison_final*.json
+/evaluation/comparison_final*.md
+/evaluation/review_final*.json
+/evaluation/partial_summary.json
+frontend/next-env.d.ts
+*.pem
+*.pfx
+*.key
+*.sqlite
+*.sqlite3

@@ -1,0 +1,268 @@
+@import "tailwindcss";
+:root {
+  color: #192842;
+  background: #f5f7fb;
+  font:
+    14px Arial,
+    sans-serif;
+}
+body {
+  margin: 0;
+}
+button,
+select {
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+aside {
+  background: #11213a;
+  color: #c1cde2;
+  position: fixed;
+  width: 224px;
+  height: 100vh;
+  padding: 28px 16px;
+  overflow: auto;
+}
+aside button {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  padding: 13px;
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 4px;
+  text-align: left;
+}
+aside button:hover,
+aside .active {
+  background: #284369;
+  color: white;
+}
+aside .active {
+  box-shadow: inset 3px 0 #53dbbf;
+}
+main {
+  margin-left: 224px;
+  padding: 34px 4%;
+  max-width: 1700px;
+}
+h1 {
+  font-size: 28px;
+  letter-spacing: -1px;
+  font-weight: 700;
+}
+h2 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+small,
+label {
+  display: block;
+  color: #60718a;
+  font-size: 13px;
+}
+small {
+  margin: 6px 0;
+}
+section,
+article {
+  background: white;
+  border: 1px solid #dfe6ef;
+  border-radius: 14px;
+  padding: 22px;
+  min-width: 0;
+  box-shadow: 0 3px 6px #14284404;
+}
+article strong {
+  display: block;
+  font-size: 27px;
+  margin-top: 10px;
+}
+.primary,
+.minor {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border-radius: 8px;
+  background: #11685f;
+  color: white;
+  font-weight: 600;
+  padding: 11px 15px;
+}
+.minor {
+  background: #e9f0f7;
+  color: #224269;
+}
+.primary:hover {
+  background: #084d47;
+}
+.minor:hover {
+  background: #dae5ef;
+}
+input,
+select,
+textarea {
+  padding: 10px;
+  border-radius: 7px;
+  border: 1px solid #d7dfeb;
+  background: white;
+  color: #182d49;
+  max-width: 100%;
+}
+label input,
+label textarea,
+label select {
+  width: 100%;
+  margin-top: 6px;
+}
+input[type="checkbox"] {
+  width: auto;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 14px;
+  background: #121f34;
+  color: #d0e3fc;
+  border-radius: 8px;
+  font:
+    13px/1.65 Consolas,
+    monospace;
+  margin: 10px 0;
+  max-height: 420px;
+  overflow: auto;
+}
+.rowitem {
+  display: grid;
+  grid-template-columns: 85px 2fr 1fr 1fr 1.2fr;
+  text-align: left;
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid #edf1f6;
+  padding: 16px 6px;
+  width: 100%;
+  min-width: 650px;
+}
+.rowitem:hover {
+  background: #f6f9fc;
+}
+.badge {
+  font-size: 12px;
+  padding: 5px 9px;
+  background: #eef3fc;
+  color: #375786;
+  border-radius: 6px;
+  width: fit-content;
+}
+.High,
+.Failed,
+.Critical {
+  background: #fff0e9;
+  color: #ad421a;
+}
+.Resolved,
+.Low {
+  background: #ddf6ef;
+  color: #067463;
+}
+summary {
+  cursor: pointer;
+  padding: 10px 0;
+  font-weight: 600;
+}
+@media (max-width: 850px) {
+  aside {
+    position: static;
+    width: 100%;
+    height: auto;
+    display: flex;
+    padding: 12px;
+    gap: 4px;
+  }
+  aside button {
+    width: auto;
+    white-space: nowrap;
+  }
+  main {
+    margin: 0;
+    padding: 18px;
+  }
+  h1 {
+    font-size: 22px;
+  }
+  section,
+  article {
+    padding: 14px;
+  }
+}
+.debug fieldset {
+  min-width: 0;
+}
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 14px 0;
+}
+.debug label,
+.debug summary {
+  display: block;
+  cursor: pointer;
+  padding: 8px;
+}
+.debug textarea {
+  width: 100%;
+}
+.debug details,
+.debug article {
+  padding: 12px;
+  border-bottom: 1px solid #dae1ee;
+}
+.debug button:not(.primary),
+.debug a {
+  color: #2055aa;
+  padding: 7px;
+}
+.debug pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 360px;
+  overflow: auto;
+}
+.debug input[type="checkbox"] {
+  width: auto;
+}
+
+.debug .pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 12px;
+}
+.debug .pair pre {
+  padding: 14px;
+  background: #11213a;
+  color: #e1efff;
+  border-radius: 8px;
+}
+.debug .pair pre + pre {
+  background: #e6f6ef;
+  color: #174339;
+}
+.debug progress {
+  accent-color: #2055aa;
+  max-width: 100%;
+}
+.debug fieldset {
+  border: 0;
+}
+.debug .tools button {
+  overflow-wrap: anywhere;
+}
+.debug label.minor input[hidden] {
+  display: none;
+}

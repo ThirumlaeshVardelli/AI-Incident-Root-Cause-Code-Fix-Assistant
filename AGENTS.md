@@ -1,0 +1,1 @@
+Use Python 3.12 and npm ci. Keep validation offline and disposable. Never run imported tests on the host. Run Ruff, pytest tests, frontend lint and build after changes. Record measured results in PROGRESS.md.

@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+psycopg[binary]
+langgraph
+langchain-openai
+python-dotenv
+pytest
+ruff
+httpx
+onnxruntime
+tokenizers==0.22.2
+numpy
+pydantic
+starlette

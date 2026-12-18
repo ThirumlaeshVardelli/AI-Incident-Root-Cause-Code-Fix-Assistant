@@ -1,0 +1,420 @@
+{
+  "size": 1,
+  "progress": {
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "D": 1
+  },
+  "complete": true,
+  "metrics": {
+    "A": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_location": 1.0,
+      "file": 1.0,
+      "function": 1.0,
+      "applicable": 1.0,
+      "compiled": 1.0,
+      "hidden": 1.0,
+      "verified": 1.0,
+      "controls": 1.0,
+      "failure": 0.0,
+      "false_positive": null,
+      "abstention": 0.0,
+      "provider_failures": 0,
+      "mean_seconds": 2.25,
+      "median_seconds": 2.25,
+      "validation_seconds": 5.33,
+      "wait_seconds": 0,
+      "requests": 1,
+      "requests_per_repair": 1.0,
+      "tokens": 937,
+      "input": 614,
+      "output": 323,
+      "tokens_per_repair": 937.0,
+      "categories": {
+        "pilot": {
+          "repaired": 1
+        }
+      }
+    },
+    "B": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_location": 1.0,
+      "file": 1.0,
+      "function": 1.0,
+      "applicable": 1.0,
+      "compiled": 1.0,
+      "hidden": 1.0,
+      "verified": 1.0,
+      "controls": 1.0,
+      "failure": 0.0,
+      "false_positive": null,
+      "abstention": 0.0,
+      "provider_failures": 0,
+      "mean_seconds": 6.422000000020489,
+      "median_seconds": 6.422000000020489,
+      "validation_seconds": 0.75,
+      "wait_seconds": 1.0469999999622814,
+      "requests": 1,
+      "requests_per_repair": 1.0,
+      "tokens": 1082,
+      "input": 747,
+      "output": 335,
+      "tokens_per_repair": 1082.0,
+      "categories": {
+        "pilot": {
+          "repaired": 1
+        }
+      }
+    },
+    "C": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_location": 1.0,
+      "file": 1.0,
+      "function": 1.0,
+      "applicable": 1.0,
+      "compiled": 1.0,
+      "hidden": 1.0,
+      "verified": 1.0,
+      "controls": 1.0,
+      "failure": 0.0,
+      "false_positive": null,
+      "abstention": 0.0,
+      "provider_failures": 0,
+      "mean_seconds": 10.937999999965541,
+      "median_seconds": 10.937999999965541,
+      "validation_seconds": 0.73,
+      "wait_seconds": 9.09399999998277,
+      "requests": 1,
+      "requests_per_repair": 1.0,
+      "tokens": 1090,
+      "input": 753,
+      "output": 337,
+      "tokens_per_repair": 1090.0,
+      "categories": {
+        "pilot": {
+          "repaired": 1
+        }
+      }
+    },
+    "D": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_location": 1.0,
+      "file": 1.0,
+      "function": 1.0,
+      "applicable": 1.0,
+      "compiled": 1.0,
+      "hidden": 1.0,
+      "verified": 1.0,
+      "controls": 1.0,
+      "failure": 0.0,
+      "false_positive": null,
+      "abstention": 0.0,
+      "provider_failures": 0,
+      "mean_seconds": 12.76600000000326,
+      "median_seconds": 12.76600000000326,
+      "validation_seconds": 0.77,
+      "wait_seconds": 9.39100000000326,
+      "requests": 1,
+      "requests_per_repair": 1.0,
+      "tokens": 1108,
+      "input": 753,
+      "output": 355,
+      "tokens_per_repair": 1108.0,
+      "categories": {
+        "pilot": {
+          "repaired": 1
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": 1,
+      "category": "pilot",
+      "arm": "A",
+      "files": {
+        "service.py": "def process(x):\n    return x+4\n",
+        "test_dev.py": "from service import process\ndef test_api(): assert callable(process)\ndef test_example(): assert process(6)==2\n"
+      },
+      "contract": "Subtract four from input",
+      "model": "openai/gpt-oss-120b",
+      "digest": "e304e317775b0f48d19f132905602a6a9371b7fec01f73e280ab177426c11109",
+      "budget": 1,
+      "temperature": 0,
+      "usage": {
+        "requests": 1,
+        "reported": 1,
+        "tokens": 937,
+        "input": 614,
+        "output": 323,
+        "wait": 0,
+        "paced": 12
+      },
+      "issues": [
+        {
+          "path": "service.py",
+          "line": 2,
+          "category": "functional",
+          "severity": "high",
+          "cause": "The function adds 4 instead of subtracting as required by the contract",
+          "risk": "Contract violation leading to incorrect results",
+          "confidence": 1.0,
+          "old": "    return x+4",
+          "new": "    return x-4"
+        }
+      ],
+      "status": "issues",
+      "attempts": 1,
+      "submitted": true,
+      "latency": 2.25,
+      "corrected": {
+        "service.py": "def process(x):\n    return x-4\n",
+        "test_dev.py": "from service import process\ndef test_api(): assert callable(process)\ndef test_example(): assert process(6)==2\n"
+      },
+      "applicable": true,
+      "compiled": true,
+      "behavior": true,
+      "control": true,
+      "success": true,
+      "validation": 5.33,
+      "passed": [
+        "test_dev.py::test_api",
+        "test_dev.py::test_example",
+        "test_private.py::test_control",
+        "test_private.py::test_defect"
+      ],
+      "failed": [],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "bugs": 1,
+      "file_hits": 1,
+      "function_hits": 1,
+      "bug_passes": 1
+    },
+    {
+      "id": 1,
+      "category": "pilot",
+      "arm": "B",
+      "files": {
+        "service.py": "def process(x):\n    return x+4\n",
+        "test_dev.py": "from service import process\ndef test_api(): assert callable(process)\ndef test_example(): assert process(6)==2\n"
+      },
+      "contract": "Subtract four from input",
+      "model": "openai/gpt-oss-120b",
+      "digest": "e304e317775b0f48d19f132905602a6a9371b7fec01f73e280ab177426c11109",
+      "budget": 1,
+      "temperature": 0,
+      "usage": {
+        "requests": 1,
+        "reported": 1,
+        "tokens": 1082,
+        "input": 747,
+        "output": 335,
+        "wait": 1.0469999999622814,
+        "paced": 12
+      },
+      "issues": [
+        {
+          "path": "service.py",
+          "line": 2,
+          "category": "functional",
+          "severity": "high",
+          "cause": "Returns x+4 instead of subtracting 4",
+          "risk": "Incorrect output violates contract and fails tests",
+          "confidence": 1.0,
+          "old": "    return x+4",
+          "new": "    return x-4"
+        }
+      ],
+      "status": "issues",
+      "attempts": 1,
+      "submitted": true,
+      "latency": 6.422000000020489,
+      "corrected": {
+        "service.py": "def process(x):\n    return x-4\n",
+        "test_dev.py": "from service import process\ndef test_api(): assert callable(process)\ndef test_example(): assert process(6)==2\n"
+      },
+      "applicable": true,
+      "compiled": true,
+      "behavior": true,
+      "control": true,
+      "success": true,
+      "validation": 0.75,
+      "passed": [
+        "test_dev.py::test_api",
+        "test_dev.py::test_example",
+        "test_private.py::test_control",
+        "test_private.py::test_defect"
+      ],
+      "failed": [],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "bugs": 1,
+      "file_hits": 1,
+      "function_hits": 1,
+      "bug_passes": 1
+    },
+    {
+      "id": 1,
+      "category": "pilot",
+      "arm": "C",
+      "files": {
+        "service.py": "def process(x):\n    return x+4\n",
+        "test_dev.py": "from service import process\ndef test_api(): assert callable(process)\ndef test_example(): assert process(6)==2\n"
+      },
+      "contract": "Subtract four from input",
+      "model": "openai/gpt-oss-120b",
+      "digest": "e304e317775b0f48d19f132905602a6a9371b7fec01f73e280ab177426c11109",
+      "budget": 1,
+      "temperature": 0,
+      "usage": {
+        "requests": 1,
+        "reported": 1,
+        "tokens": 1090,
+        "input": 753,
+        "output": 337,
+        "wait": 9.09399999998277,
+        "paced": 12
+      },
+      "issues": [
+        {
+          "path": "service.py",
+          "line": 2,
+          "category": "logic",
+          "severity": "high",
+          "cause": "Incorrect arithmetic operation; adds instead of subtracting four as required by contract.",
+          "risk": "Function returns wrong result, violating contract and causing test failures.",
+          "confidence": 1.0,
+          "old": "    return x+4",
+          "new": "    return x-4"
+        }
+      ],
+      "status": "issues",
+      "attempts": 1,
+      "submitted": true,
+      "latency": 10.937999999965541,
+      "corrected": {
+        "service.py": "def process(x):\n    return x-4\n",
+        "test_dev.py": "from service import process\ndef test_api(): assert callable(process)\ndef test_example(): assert process(6)==2\n"
+      },
+      "applicable": true,
+      "compiled": true,
+      "behavior": true,
+      "control": true,
+      "success": true,
+      "validation": 0.73,
+      "passed": [
+        "test_dev.py::test_api",
+        "test_dev.py::test_example",
+        "test_private.py::test_control",
+        "test_private.py::test_defect"
+      ],
+      "failed": [],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "bugs": 1,
+      "file_hits": 1,
+      "function_hits": 1,
+      "bug_passes": 1
+    },
+    {
+      "id": 1,
+      "category": "pilot",
+      "arm": "D",
+      "files": {
+        "service.py": "def process(x):\n    return x+4\n",
+        "test_dev.py": "from service import process\ndef test_api(): assert callable(process)\ndef test_example(): assert process(6)==2\n"
+      },
+      "contract": "Subtract four from input",
+      "model": "openai/gpt-oss-120b",
+      "digest": "e304e317775b0f48d19f132905602a6a9371b7fec01f73e280ab177426c11109",
+      "budget": 1,
+      "temperature": 0,
+      "usage": {
+        "requests": 1,
+        "reported": 1,
+        "tokens": 1108,
+        "input": 753,
+        "output": 355,
+        "wait": 9.39100000000326,
+        "paced": 12
+      },
+      "issues": [
+        {
+          "path": "service.py",
+          "line": 2,
+          "category": "logic",
+          "severity": "high",
+          "cause": "The function adds 4 instead of subtracting, violating the contract \"Subtract four from input\".",
+          "risk": "Incorrect output leads to failing behavior and test failures.",
+          "confidence": 1.0,
+          "old": "    return x+4",
+          "new": "    return x-4",
+          "id": 1,
+          "function": "process",
+          "source": "    return x+4",
+          "confirmation": "Suspected"
+        }
+      ],
+      "status": "Reproduced and passed",
+      "attempts": 1,
+      "events": [
+        "Snapshot",
+        "Detect",
+        "Static",
+        "Retrieve",
+        "Investigate",
+        "Citations",
+        "Patch",
+        "Test",
+        "Review",
+        "Report"
+      ],
+      "submitted": true,
+      "latency": 12.76600000000326,
+      "corrected": {
+        "service.py": "def process(x):\n    return x-4\n",
+        "test_dev.py": "from service import process\ndef test_api(): assert callable(process)\ndef test_example(): assert process(6)==2\n"
+      },
+      "applicable": true,
+      "compiled": true,
+      "behavior": true,
+      "control": true,
+      "success": true,
+      "validation": 0.77,
+      "passed": [
+        "test_dev.py::test_api",
+        "test_dev.py::test_example",
+        "test_private.py::test_control",
+        "test_private.py::test_defect"
+      ],
+      "failed": [],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "bugs": 1,
+      "file_hits": 1,
+      "function_hits": 1,
+      "bug_passes": 1
+    }
+  ],
+  "paired": {
+    "both": 1
+  },
+  "points": 0,
+  "relative": 0.0,
+  "interval": null
+}

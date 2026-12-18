@@ -1,0 +1,255 @@
+{
+  "incidents": 30,
+  "cause_location": 0.4666666666666667,
+  "applicable": 0.4666666666666667,
+  "repaired": 0.4666666666666667,
+  "seconds": 11.384333333333332,
+  "median_seconds": 10.469999999999999,
+  "requests": 68,
+  "responses_with_usage": 44,
+  "reported_tokens": 45589,
+  "validated_attempts": 14,
+  "refined_incidents": 0,
+  "cases": [
+    {
+      "id": 0,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 8.08
+    },
+    {
+      "id": 1,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 6.16
+    },
+    {
+      "id": 2,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 8.94
+    },
+    {
+      "id": 3,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 3.81
+    },
+    {
+      "id": 4,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 2.84
+    },
+    {
+      "id": 5,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 2.39
+    },
+    {
+      "id": 6,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 6.56
+    },
+    {
+      "id": 7,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 11.02
+    },
+    {
+      "id": 8,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 3.72
+    },
+    {
+      "id": 9,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 11.62
+    },
+    {
+      "id": 10,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 23.72
+    },
+    {
+      "id": 11,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 10.53
+    },
+    {
+      "id": 12,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 2.53
+    },
+    {
+      "id": 13,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 23.64
+    },
+    {
+      "id": 14,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 15.12
+    },
+    {
+      "id": 15,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 15.66
+    },
+    {
+      "id": 16,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 22.08
+    },
+    {
+      "id": 17,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 11.55
+    },
+    {
+      "id": 18,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 10.03
+    },
+    {
+      "id": 19,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 6.33
+    },
+    {
+      "id": 20,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 3.78
+    },
+    {
+      "id": 21,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 11.7
+    },
+    {
+      "id": 22,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 23.27
+    },
+    {
+      "id": 23,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 14.94
+    },
+    {
+      "id": 24,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 10.41
+    },
+    {
+      "id": 25,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 2.17
+    },
+    {
+      "id": 26,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 22.67
+    },
+    {
+      "id": 27,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 13.41
+    },
+    {
+      "id": 28,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 9.88
+    },
+    {
+      "id": 29,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 22.97
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "incidents": 30,
+  "cause_location": 0.9666666666666667,
+  "applicable": 0.9333333333333333,
+  "repaired": 0.9333333333333333,
+  "seconds": 37.169999999999995,
+  "median_seconds": 16.875,
+  "requests": 84,
+  "responses_with_usage": 62,
+  "reported_tokens": 68583,
+  "evidence_rechecks": 3,
+  "validated_attempts": 28,
+  "refined_incidents": 0,
+  "cases": [
+    {
+      "id": 0,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 7.98,
+      "behavior_verified": true
+    },
+    {
+      "id": 1,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 8.3,
+      "behavior_verified": true
+    },
+    {
+      "id": 2,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 14.95,
+      "behavior_verified": true
+    },
+    {
+      "id": 3,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 15.73,
+      "behavior_verified": true
+    },
+    {
+      "id": 4,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 15.53,
+      "behavior_verified": true
+    },
+    {
+      "id": 5,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 17.47,
+      "behavior_verified": false
+    },
+    {
+      "id": 6,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 15.95,
+      "behavior_verified": true
+    },
+    {
+      "id": 7,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 14.08,
+      "behavior_verified": true
+    },
+    {
+      "id": 8,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 15.5,
+      "behavior_verified": true
+    },
+    {
+      "id": 9,
+      "cause_location": false,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 12.7,
+      "behavior_verified": false
+    },
+    {
+      "id": 10,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 24.33,
+      "behavior_verified": true
+    },
+    {
+      "id": 11,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 16.78,
+      "behavior_verified": true
+    },
+    {
+      "id": 12,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 16.41,
+      "behavior_verified": true
+    },
+    {
+      "id": 13,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 15.8,
+      "behavior_verified": true
+    },
+    {
+      "id": 14,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 15.73,
+      "behavior_verified": true
+    },
+    {
+      "id": 15,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 16.5,
+      "behavior_verified": true
+    },
+    {
+      "id": 16,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 18.84,
+      "behavior_verified": true
+    },
+    {
+      "id": 17,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 18.06,
+      "behavior_verified": true
+    },
+    {
+      "id": 18,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 17.47,
+      "behavior_verified": true
+    },
+    {
+      "id": 19,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 16.53,
+      "behavior_verified": true
+    },
+    {
+      "id": 20,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 16.97,
+      "behavior_verified": true
+    },
+    {
+      "id": 21,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 38.56,
+      "behavior_verified": true
+    },
+    {
+      "id": 22,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 26.03,
+      "behavior_verified": true
+    },
+    {
+      "id": 23,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 26.22,
+      "behavior_verified": true
+    },
+    {
+      "id": 24,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 567.61,
+      "behavior_verified": true
+    },
+    {
+      "id": 25,
+      "cause_location": true,
+      "applicable": false,
+      "repaired": false,
+      "attempts": 0,
+      "seconds": 18.11,
+      "behavior_verified": false
+    },
+    {
+      "id": 26,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 28.03,
+      "behavior_verified": true
+    },
+    {
+      "id": 27,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 25.73,
+      "behavior_verified": true
+    },
+    {
+      "id": 28,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 26.84,
+      "behavior_verified": true
+    },
+    {
+      "id": 29,
+      "cause_location": true,
+      "applicable": true,
+      "repaired": true,
+      "attempts": 1,
+      "seconds": 26.36,
+      "behavior_verified": true
+    }
+  ],
+  "extra_tests": 56,
+  "extra_passed": 55,
+  "strict_repairs": 27,
+  "quota_recoveries": 1
+}

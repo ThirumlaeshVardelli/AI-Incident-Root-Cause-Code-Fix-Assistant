@@ -1,0 +1,38 @@
+{
+  "name": "incident-console",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start -H 127.0.0.1",
+    "lint": "eslint app",
+    "typecheck": "tsc --noEmit",
+    "postinstall": "node build-editor.mjs"
+  },
+  "dependencies": {
+    "@monaco-editor/react": "4",
+    "@radix-ui/react-tabs": "1",
+    "lucide-react": "latest",
+    "monaco-editor": "latest",
+    "next": "16",
+    "react": "19",
+    "react-dom": "19",
+    "recharts": "3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4",
+    "@types/node": "22",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "esbuild": "^0.28.2",
+    "eslint": "9",
+    "eslint-config-next": "16",
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.3",
+    "tailwindcss": "4",
+    "typescript": "5"
+  },
+  "overrides": {
+    "dompurify": "3.5.1"
+  }
+}

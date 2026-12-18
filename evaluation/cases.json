@@ -1,0 +1,68 @@
+[
+  {
+    "service": "profile",
+    "name": "display_name",
+    "old": "value.strip()",
+    "fix": "(value or '').strip()",
+    "title": "Missing user name raises AttributeError",
+    "cause": "Handle a missing value before trimming",
+    "expected": "''",
+    "query": "Missing user name raises AttributeError in display_name",
+    "target": "service.py"
+  },
+  {
+    "service": "orders",
+    "name": "last_order",
+    "old": "value[len(value)]",
+    "fix": "value[-1]",
+    "title": "Final order raises IndexError",
+    "cause": "Length is one past the last valid index for nonempty lists",
+    "expected": "2",
+    "query": "Final order raises IndexError in last_order",
+    "target": "service.py"
+  },
+  {
+    "service": "gateway",
+    "name": "valid_age",
+    "old": "value >= 18",
+    "fix": "type(value) is int and value >= 18",
+    "title": "String age raises TypeError",
+    "cause": "Check the API input type before comparison",
+    "expected": "False",
+    "query": "String age raises TypeError in valid_age",
+    "target": "service.py"
+  },
+  {
+    "service": "billing",
+    "name": "tax",
+    "old": "value * 10",
+    "fix": "value / 10",
+    "title": "Tax exceeds invoice amount",
+    "cause": "Ten percent requires division by ten",
+    "expected": "10",
+    "query": "Tax exceeds invoice amount in tax",
+    "target": "service.py"
+  },
+  {
+    "service": "parser",
+    "name": "parse_count",
+    "old": "except KeyError:",
+    "fix": "except ValueError:",
+    "title": "Invalid count escapes parser",
+    "cause": "int raises ValueError on malformed strings",
+    "expected": "0",
+    "query": "Invalid count escapes parser in parse_count",
+    "target": "service.py"
+  },
+  {
+    "service": "storage",
+    "name": "active_users",
+    "old": "active=0",
+    "fix": "active=1",
+    "title": "Inactive database users returned",
+    "cause": "Filter for the active flag",
+    "expected": "[(2,)]",
+    "query": "Inactive database users returned in active_users",
+    "target": "service.py"
+  }
+]
